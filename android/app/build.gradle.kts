@@ -58,3 +58,7 @@ tasks.configureEach {
         enabled = false
     }
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
